@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISL Translator | 2026 Interface Paradigm</title>
+    
+    <!-- Robust Font Loading (Avoids @import blocks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@100..800&family=Anek+Latin:wght@100..800&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="ambient-glow"></div>
+
+    <!-- GLASSMORPHISM 2.0 NAVBAR -->
+    <nav class="navbar">
+        <div class="brand">🤟 <span>ISL Translator</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Real-Time Translation</a></li>
+            <li><a href="#">Learning Center</a></li>
+            <li><a href="#">System Diagnostics</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn-tactile btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.8rem;">
+                Indic: Anek Variable
+            </button>
+        </div>
+    </nav>
+
+    <main class="app-container">
+        <!-- EXECUTIVE OVERVIEW -->
+        <header class="hero-section">
+            <h1 class="hero-title">Spatial-Temporal Translation</h1>
+            <p class="hero-subtitle">Deciphering Indian Sign Language through 316-dimensional skeletal topology.</p>
+        </header>
+
+        <!-- GENERATIVE INTERFACE GRID -->
+        <div class="interface-grid">
+            
+            <!-- LEFT: SPATIAL VIDEO PANEL -->
+            <section class="video-panel">
+                <video id="webcam-feed" muted playsinline></video>
+                <canvas id="skeletal-canvas"></canvas>
+                
+                <div class="video-overlay">
+                    <div class="status-badge" id="camera-status">DISCONNECTED</div>
+                    
+                    <!-- AMBIENT CALIBRATION OVERLAY (Prompted by Intelligence) -->
+                    <div id="calibration-prompt" style="display: none; background: rgba(217, 119, 6, 0.2); padding: 1rem; border-radius: 12px; backdrop-filter: blur(5px); border: 1px solid var(--accent-gold);">
+                        <p style="font-size: 0.85rem; color: #FDE68A;">⚠️ Suboptimal lighting detected. Align hands with the central focal point.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- RIGHT: CONFIDENCE UI & CONTROLS -->
+            <aside class="interaction-sidebar">
+                <div class="confidence-card">
+                    <div class="prediction-box">
+                        <div class="prediction-label">Current Inference</div>
+                        <div class="prediction-value" id="current-gesture">—</div>
+                    </div>
+
+                    <div class="confidence-stats">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.8rem; font-weight: 700; color: var(--text-secondary);">
+                            <span>Model Confidence</span>
+                            <span id="confidence-pct">0%</span>
+                        </div>
+                        <div class="confidence-meter">
+                            <div class="confidence-fill" id="confidence-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="diagnostics-summary" style="font-size: 0.75rem; color: var(--text-secondary); background: rgba(255,255,255,0.02); padding: 1rem; border-radius: 12px;">
+                        <p>ST-GCN Latency: <span id="latency-ms">0ms</span></p>
+                        <p>Tracking Fidelity: <span id="fidelity-pct">0%</span></p>
+                    </div>
+
+                    <div class="controls-row">
+                        <button class="btn-tactile btn-start" id="start-btn">▶ Activate AI</button>
+                        <button class="btn-tactile btn-stop" id="stop-btn">■ Deactivate</button>
+                    </div>
+                </div>
+
+                <!-- ALGORITHMIC FALLBACK SUGGESTIONS (Dynamic) -->
+                <div id="fallback-suggestions" style="margin-top: 1.5rem; display: none;">
+                    <p style="font-size: 0.75rem; color: var(--text-bronze); margin-bottom: 0.5rem; text-transform: uppercase;">Topological Alternatives (K-NN):</p>
+                    <div class="controls-row" id="suggestions-list" style="margin-top: 0;">
+                        <!-- suggestion buttons injected here -->
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+
+        <!-- BOTTOM: STREAMING OUTPUT -->
+        <section class="output-card">
+            <div class="output-header">
+                <div class="output-title">Streaming Translation Output</div>
+                <button class="btn-tactile btn-secondary" id="clear-btn" style="padding: 0.4rem 0.8rem; font-size: 0.7rem;">Clear Log</button>
+            </div>
+            <div class="streaming-text" id="output-stream">
+                <span class="cursor-blink"></span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

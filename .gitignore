@@ -1,12 +1,51 @@
-# Python-generated files
+# Python
 __pycache__/
-*.py[oc]
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
 build/
+develop-eggs/
 dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
 wheels/
-*.egg-info
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Virtual environments
-.venv
-.cache/
+# Virtual Environment
+.venv/
+venv/
+ENV/
 
+# Data & Models (Large Binary Files)
+data/Train/
+data/Validation/
+data/Test/
+data/landmark_data/*.npy
+data/landmark_data/synthetic_*.npy
+models/*.pth
+models/*.onnx
+models/*.onnx.data
+src/.cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
